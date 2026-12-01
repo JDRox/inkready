@@ -1,0 +1,39 @@
+name: Bug report
+description: A conversion crashed, or the colouring page looks wrong
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you ran, and what you got instead. Paste the command and any error text.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: inkready version
+      description: Output of `inkready --version`, plus your Python version.
+      placeholder: inkready 0.1.0, Python 3.12
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - photo
+        - illustration
+        - not sure
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Can you share the input?
+      description: A small crop is enough. Do not attach anyone else's private photos.
