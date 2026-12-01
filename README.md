@@ -108,7 +108,7 @@ from inkready import convert, batch, render_line_art
 convert("photo.jpg", "out/", mode="photo", detail="medium", trim="6x9", bleed=0.125)
 
 art = render_line_art("sketch.png", mode="illustration", thickness=0)
-art.save_png("line.png")   # 300 DPI tag included
+art.save_png("line.png")  # 300 DPI tag included
 art.save_svg("line.svg")
 
 batch("pages/", "book.pdf", blank_backs=True, page_numbers=True)
