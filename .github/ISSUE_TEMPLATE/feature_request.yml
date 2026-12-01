@@ -1,0 +1,16 @@
+name: Feature request
+description: A trim size, a flag, or a cleanup improvement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to print?
+      description: For example a KDP 8.5 in square, a classroom handout, or an Etsy page.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should inkready do?
+    validations:
+      required: true
